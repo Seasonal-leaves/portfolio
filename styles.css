@@ -143,6 +143,9 @@ section.hero { border-top: 0; padding: 96px 0 72px; }
 
 .contact { text-align: left; }
 .contact h2 { max-width: 640px; }
+.contact-grid { display: flex; gap: 40px; align-items: center; }
+.contact-photo { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); }
+@media (max-width: 700px) { .contact-grid { flex-direction: column; align-items: flex-start; gap: 24px; } .contact-photo { width: 140px; height: 140px; } }
 .contact .links { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 28px; font-weight: 600; }
 
 footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
