@@ -19,9 +19,9 @@
     <ul>
       <li><a href="#work">Work</a></li>
       <li class="hide-sm"><a href="#builds">Builds</a></li>
-      <li class="hide-sm"><a href="#about">About</a></li>
+      <li class="hide-sm"><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a class="cv" href="assets/Rituparno_Sen_CV.pdf" target="_blank" rel="noopener">CV ↗</a></li>
+      <li><a class="cv-pill" href="assets/Rituparno_Sen_CV.pdf" target="_blank" rel="noopener">Resume ↓</a></li>
     </ul>
   </div>
 </nav>
@@ -33,11 +33,11 @@
     <div class="hero-grid">
     <div class="hero-text">
     <p class="eyebrow">Product Manager · AI · B2B SaaS</p>
-    <h1>I turn messy customer problems into products that ship, <em>increasingly with AI.</em></h1>
-    <p class="lede">I'm a PM at Muvi, a B2B video-streaming platform, where I own the iOS, Android and 7 TV apps plus the no-code builder our customers use to design them. I shipped the first AI feature in our mobile app builder. Before that I did a data science degree at IIT Madras and worked as a business analyst in payments.</p>
+    <h1>I turn customer problems into <em>AI products that ship.</em></h1>
+    <p class="lede">PM at Muvi, a B2B video-streaming platform. I own the iOS, Android and 7 TV apps, and the no-code builder customers design them with. IIT Madras data science grad, ex-payments analyst.</p>
     <div class="btns">
       <a class="btn primary" href="#work">See case studies</a>
-      <a class="btn" href="mailto:ritam_sen@ymail.com">Get in touch</a>
+      <button class="btn copy-email" type="button" data-email="ritam_sen@ymail.com">Copy email</button>
     </div>
     <div class="tags">
       <span class="tag">Gemini · LLM features</span>
@@ -70,6 +70,7 @@
 
     <div class="cards">
       <a class="card feature fade" href="work/ai-theming.html">
+        <img class="thumb" src="assets/card-ai-theming.webp" alt="Mobile Visual Designer theme manager with a phone preview" width="960" height="640" loading="lazy">
         <span class="kicker">AI PM · Muvi · 2026</span>
         <h3>Shipping the first AI feature in Muvi's mobile app builder: app theming from a prompt, a screenshot or a URL</h3>
         <p>Customers struggled to make their app look like their brand. I scoped a Gemini-powered theming feature, defined how to judge its output, and set the validation and fallback-model rules so a bad generation never reached a customer's app.</p>
@@ -78,6 +79,7 @@
       </a>
 
       <a class="card fade" href="work/visual-designer.html">
+        <img class="thumb" src="assets/card-tv-designer.webp" alt="TV app Visual Designer editing homepage banners" width="960" height="640" loading="lazy">
         <span class="kicker">Platform · Muvi · 2026</span>
         <h3>Cutting support load by fixing recurring problems in the no-code builder</h3>
         <p>I grouped Visual Designer tickets into patterns, fixed the top issues across customers in the product, and launched a TV designer with real-time preview.</p>
@@ -86,6 +88,7 @@
       </a>
 
       <a class="card fade" href="work/shorts.html">
+        <img class="thumb" src="assets/card-shorts.webp" alt="Shorts vertical video player on two phones" width="960" height="640" loading="lazy">
         <span class="kicker">0→1 · Muvi · 2026</span>
         <h3>Launching Shorts: a vertical micro-drama app, from first release to monetisation in 10 weeks</h3>
         <p>I held the R1 scope, shipped coin-based monetisation, then moved ads into the current release when a customer needed them.</p>
@@ -125,15 +128,37 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Also shipped</h2>
-      <p>About 30 features and releases in my first 14 months at Muvi, with 10+ public launches.</p>
+      <p>20 highlights from Muvi and Innoviti, beyond the case studies. Filter by area.</p>
     </div>
-    <ul class="shipped">
-      <li><b>Ads in Shorts in ~3 months</b><span>VAST, AdMob interstitials and custom creatives, moved into the current release so a new AVOD customer could launch.</span></li>
-      <li><b>Shorts + VOD on TV</b><span>Vertical micro-drama on Android TV and Fire TV, built for 3+ customers who were waiting for it.</span></li>
-      <li><b>Analytics on TV apps</b><span>Reversed a "not feasible" call by finding a server-side GA4 route, turning it into a standard capability.</span></li>
-      <li><b>8-app enterprise go-live</b><span>Cleared one customer's go-live blockers across 8 app platforms with a per-platform delivery plan.</span></li>
-      <li><b>QR checkout on smart TVs</b><span>Scan on the TV, pay on your phone. Live on Samsung, LG and VIDAA.</span></li>
-      <li><b>Live chat on mobile and TV</b><span>Interactive chat on mobile and read-only chat on every TV platform. Only one competitor had it on TV.</span></li>
+    <div class="filters" role="group" aria-label="Filter by area">
+      <button type="button" class="chip active" data-filter="all">All</button>
+      <button type="button" class="chip" data-filter="ai">AI</button>
+      <button type="button" class="chip" data-filter="money">Monetisation</button>
+      <button type="button" class="chip" data-filter="tv">TV apps</button>
+      <button type="button" class="chip" data-filter="builder">Builder</button>
+      <button type="button" class="chip" data-filter="fintech">Fintech</button>
+    </div>
+    <ul class="impact">
+      <li class="tile ai"><span class="area">AI</span><b>AI theming in the mobile builder</b><p>Gemini themes an app from a prompt, screenshot or URL, with a fallback model and a safe default. Lead conversion 5%→7%.</p><span class="status">Shipped</span></li>
+      <li class="tile ai"><span class="area">AI</span><b>AI Template</b><p>A prompt-to-app builder: a prompt, screenshot or Figma file becomes a custom front end on Muvi's APIs.</p><span class="status wip">In progress</span></li>
+      <li class="tile ai"><span class="area">AI</span><b>Natural-language content discovery</b><p>An in-app agent for searches like "mystery movies without violence", prototyped in Google AI Studio.</p><span class="status">Prototype approved</span></li>
+      <li class="tile money"><span class="area">Monetisation</span><b>Coins in Shorts</b><p>Coin-based monetisation for a 0→1 micro-drama app in about 10 weeks. 67% of 15 customers now monetise.</p><span class="status">Shipped</span></li>
+      <li class="tile money"><span class="area">Monetisation</span><b>Ads in Shorts in ~3 months</b><p>VAST, AdMob interstitials and custom creatives, moved into the current release so a new AVOD customer could launch.</p><span class="status">Shipped</span></li>
+      <li class="tile money tv"><span class="area">Monetisation · TV</span><b>QR checkout on smart TVs</b><p>Scan on the TV, pay on your phone. Live on Samsung, LG and VIDAA.</p><span class="status">Shipped</span></li>
+      <li class="tile money"><span class="area">Monetisation</span><b>Muvi TV marketplace revamp</b><p>Creator follow, search, SEO share links and Google Sign-In for a pay-per-view marketplace with 13+ paying customers.</p><span class="status wip">On staging</span></li>
+      <li class="tile tv builder"><span class="area">TV · Builder</span><b>TV Visual Designer</b><p>Real-time preview, unique among major competitors. Used by 40 customers, saving an estimated 120–160 engineering days.</p><span class="status">Shipped</span></li>
+      <li class="tile tv"><span class="area">TV apps</span><b>Shorts + VOD on TV</b><p>Vertical micro-drama on Android TV and Fire TV, built for 3+ customers who were waiting for it.</p><span class="status">Shipped</span></li>
+      <li class="tile tv"><span class="area">TV apps</span><b>Analytics on TV apps</b><p>Reversed a "not feasible" call with a server-side GA4 route, now a standard capability.</p><span class="status">Shipped</span></li>
+      <li class="tile tv"><span class="area">TV apps</span><b>Live chat on mobile and TV</b><p>Interactive on mobile, read-only on every TV platform. Only one competitor had it on TV.</p><span class="status">Shipped</span></li>
+      <li class="tile tv"><span class="area">TV apps</span><b>8-app enterprise go-live</b><p>Cleared one customer's go-live blockers across 8 app platforms with a per-platform delivery plan.</p><span class="status">Led</span></li>
+      <li class="tile builder"><span class="area">Builder</span><b>Fixing the builder, not the ticket</b><p>Turned the top repeat Visual Designer issues into product fixes for every customer. 30% fewer tickets.</p><span class="status">Measured</span></li>
+      <li class="tile builder"><span class="area">Builder</span><b>Visual Designer revamp</b><p>Targets +50% usage and 20% fewer tickets for Muvi's core no-code builder.</p><span class="status wip">In progress</span></li>
+      <li class="tile builder"><span class="area">Builder</span><b>Master Template</b><p>One codebase replacing 5 front-end templates, and the base AI Template is built on.</p><span class="status">Platform</span></li>
+      <li class="tile fintech"><span class="area">Fintech · Innoviti</span><b>Revenue leakage in partner contracts</b><p>Found multi-million leakage, recovered 20% of product revenue and led to re-negotiations.</p><span class="status">Measured</span></li>
+      <li class="tile fintech"><span class="area">Fintech · Innoviti</span><b>Incentives and beat plans</b><p>Designed the frameworks behind a 20%+ rise in weekly transacting users.</p><span class="status">Measured</span></li>
+      <li class="tile fintech"><span class="area">Fintech · Innoviti</span><b>B2B campaigns</b><p>Data-driven campaigns with 400%+ transaction spikes, shaping pricing and partner decisions.</p><span class="status">Measured</span></li>
+      <li class="tile fintech"><span class="area">Fintech · Innoviti</span><b>Automated leadership reporting</b><p>Cut manual reporting effort by 80% and became the data lead in weekly CXO reviews.</p><span class="status">Shipped</span></li>
+      <li class="tile fintech"><span class="area">Fintech · Innoviti</span><b>Acquisition tracking</b><p>A framework with role-based access that kept merchant data consistent across sales and ops.</p><span class="status">Shipped</span></li>
     </ul>
   </div>
 </section>
@@ -193,9 +218,64 @@
   </div>
 </section>
 
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Experience</h2>
+      <p>Most recent first. Each line is tagged with what I did.</p>
+    </div>
+    <ol class="journey">
+      <li class="fade">
+        <span class="when">Oct 2025 – now</span>
+        <div>
+          <h3>Product Manager · Muvi</h3>
+          <p class="where">Apps, front end &amp; Muvi TV · B2B video-streaming SaaS · Remote</p>
+          <ul>
+            <li><span class="verb done">Shipped</span>Muvi's first production AI feature: app theming with Gemini, a fallback model and a safe default.</li>
+            <li><span class="verb led">Led</span>Shorts from 0→1: coins in ~10 weeks, then ads and TV. 15 customers, 67% monetising.</li>
+            <li><span class="verb done">Shipped</span>A TV Visual Designer with real-time preview, used by 40 customers.</li>
+            <li><span class="verb measured">Measured</span>30% fewer builder tickets after fixing repeat issues in the product.</li>
+            <li><span class="verb building">Building</span>AI Template (prompt to app) and the Muvi TV marketplace revamp.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="fade">
+        <span class="when">Jul 2024 – Jul 2025</span>
+        <div>
+          <h3>Business Analyst · Innoviti</h3>
+          <p class="where">Payments &amp; POS fintech · Bengaluru</p>
+          <ul>
+            <li><span class="verb measured">Measured</span>Recovered 20% of product revenue from partner-contract leakage.</li>
+            <li><span class="verb led">Led</span>Data for weekly CXO reviews, and incentive plans behind a 20%+ rise in weekly transacting users.</li>
+            <li><span class="verb done">Shipped</span>Automated reporting that cut manual effort by 80%.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="fade">
+        <span class="when">Jun 2022 – Sep 2026</span>
+        <div>
+          <h3>BS in Data Science &amp; Applications · IIT Madras</h3>
+          <p class="where">Full time Jun 2022 – Jul 2024 · CGPA 7.96</p>
+          <ul>
+            <li><span class="verb measured">Ranked</span>GATE Data Science &amp; AI 2024: AIR 2460 of 52,493 (top 4.6%).</li>
+            <li><span class="verb measured">Ranked</span>7th of 714 in a Kaggle fare-prediction challenge (R² 0.952).</li>
+          </ul>
+        </div>
+      </li>
+      <li class="fade">
+        <span class="when">Completed Jun 2022</span>
+        <div>
+          <h3>M.Sc. Physics · Central University of Punjab</h3>
+          <p class="where">Where I learned to break a problem into parts I can test.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
 <section id="about">
-  <div class="wrap about-grid">
-    <div>
+  <div class="wrap">
+    <div class="read">
       <p class="eyebrow">About</p>
       <h2>Physics, then data science, then product</h2>
       <p class="lede" style="margin-top:20px">I started in physics, where I learned to break problems down into parts I could test. Data science gave me the tools to measure things. Product is where I use both.</p>
@@ -203,13 +283,6 @@
       <p>That background is why I'm most useful on AI products. I can read an eval, follow a model trade-off, and explain to customers why a feature behaves the way it does.</p>
       <p class="muted">Looking for: AI PM and technical PM roles. Also open to fintech. Remote, or based in India.</p>
     </div>
-    <ul class="timeline">
-      <li><span class="when">Oct 2025 – now</span><b>Product Manager, Muvi</b><span>Apps, front end &amp; Muvi TV · B2B OTT SaaS</span></li>
-      <li><span class="when">Jul 2024 – Jul 2025</span><b>Business Analyst, Innoviti</b><span>Payments &amp; POS fintech · Bengaluru</span></li>
-      <li><span class="when">Jun 2022 – Sep 2026</span><b>BS Data Science, IIT Madras</b><span>Full time Jun 2022 – Jul 2024 · CGPA 7.96</span></li>
-      <li><span class="when">2024</span><b>GATE Data Science &amp; AI</b><span>AIR 2460 of 52,493</span></li>
-      <li><span class="when">Completed Jun 2022</span><b>M.Sc. Physics</b><span>Central University of Punjab</span></li>
-    </ul>
   </div>
 </section>
 
@@ -221,6 +294,7 @@
     <h2>Hiring for AI or platform product? I'd love to talk.</h2>
     <div class="links">
       <a href="mailto:ritam_sen@ymail.com">ritam_sen@ymail.com</a>
+      <button class="link-btn copy-email" type="button" data-email="ritam_sen@ymail.com">Copy email</button>
       <a href="https://www.linkedin.com/in/rituparno-sen-a95640287" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="https://github.com/Seasonal-leaves" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="https://www.kaggle.com/rituparnosen" target="_blank" rel="noopener">Kaggle ↗</a>
@@ -233,7 +307,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Rituparno Sen. Customer names are left out and figures are rounded where needed.</div>
+  <div class="wrap">© 2026 Rituparno Sen. Customer names are left out and figures are rounded where needed. Card images of Muvi features are from muvi.com.</div>
 </footer>
 
 <script src="site.js"></script>
