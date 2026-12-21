@@ -11,7 +11,7 @@ Static site (HTML/CSS/JS, no build step), deployed on Vercel.
 2. Upload every file in this folder to it (drag and drop works on github.com).
 3. Go to vercel.com → sign in with GitHub → **Add New → Project** → import `portfolio`.
 4. Framework preset: **Other**. Leave the build command and output directory empty. Click **Deploy**.
-5. Your site goes live at `portfolio-xxxx.vercel.app`. To get a cleaner name, go to Project → Settings → Domains and change it to something like `rituparnosen.vercel.app`, if it's free.
+5. Live at https://rituparnosen.vercel.app (project name: rituparnosen).
 
 Every push to `main` redeploys automatically.
 
