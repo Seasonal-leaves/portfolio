@@ -179,3 +179,24 @@ footer { padding: 32px 0 48px; border-top: 1px solid var(--line); font-size: 14p
 .fade { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
 .fade.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .fade { opacity: 1; transform: none; transition: none; } .card, .btn { transition: none; } }
+
+/* Screenshots */
+.shot { margin: 32px 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #111; }
+.shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.shot.compare { margin: 8px 0 24px; }
+.compare-frame { position: relative; width: 100%; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #111; }
+.compare-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; }
+.compare-before { position: absolute; inset: 0; clip-path: inset(0 50% 0 0); }
+.compare-frame::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); pointer-events: none; }
+.compare-frame input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+.compare-tag, .pair-tag { position: absolute; bottom: 12px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #fff; background: rgba(0,0,0,.6); padding: 4px 10px; border-radius: 999px; pointer-events: none; }
+.compare-tag.left { left: 12px; } .compare-tag.right { right: 12px; }
+.shot.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.shot.pair > div { position: relative; }
+.shot.pair .pair-tag { left: 10px; bottom: 10px; }
+.shot.pair figcaption { grid-column: 1 / -1; margin-top: 0; }
+.shot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.shot-grid .shot { margin: 16px 0; }
+@media (max-width: 640px) { .shot.pair, .shot-grid { grid-template-columns: 1fr; } }
+.card .thumb { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); aspect-ratio: 1280 / 530; object-fit: cover; }

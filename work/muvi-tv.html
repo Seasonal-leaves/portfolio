@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revamping Muvi TV: a creator pay-per-view marketplace · Rituparno Sen</title>
+  <meta name="description" content="How I owned the Muvi TV revamp end to end: a same-week quality fix, then creator follow, search, share links and Google Sign-In for a creator pay-per-view marketplace.">
+  <meta property="og:title" content="Revamping Muvi TV: a creator pay-per-view marketplace · Rituparno Sen">
+  <meta property="og:description" content="How I owned the Muvi TV revamp end to end: a same-week quality fix, then creator follow, search, share links and Google Sign-In.">
+  <meta property="og:image" content="https://rituparnosen.vercel.app/assets/muvi-tv/after-home.webp">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f5f5b'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>R</text></svg>">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Rituparno Sen</a>
+    <ul>
+      <li><a href="../index.html#work">Work</a></li>
+      <li class="hide-sm"><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a class="cv" href="../assets/Rituparno_Sen_CV.pdf" target="_blank" rel="noopener">CV ↗</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <header class="case-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#work">← All work</a>
+      <p class="eyebrow">Marketplace · Muvi · 2026</p>
+      <h1>Revamping Muvi TV: turning a cluttered catalogue into a creator marketplace people can browse, follow and share</h1>
+      <p class="lede">Muvi TV lets independent creators sell their videos and audio pay-per-view. It had paying customers but a UI that undersold them. I owned the revamp end to end, from a same-week fix to a new front end.</p>
+      <dl class="meta"><div><dt>Role</dt><dd>Product Manager, owner end to end</dd></div><div><dt>Team</dt><dd>Front end, backend, QA, design</dd></div><div><dt>Timeline</dt><dd>Apr – Dec 2026</dd></div><div><dt>Status</dt><dd>On staging · business demo Dec 2026 · go-live pending</dd></div></dl>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <figure class="shot compare fade" data-compare>
+      <div class="compare-frame" style="aspect-ratio: 1280 / 530">
+        <img src="../assets/muvi-tv/after-home.webp" alt="Revamped Muvi TV homepage: search bar in the header, a curated 'MUVI Picks' rail with clean posters and creator names" width="1280" height="530">
+        <div class="compare-before"><img src="../assets/muvi-tv/before-home.webp" alt="Old Muvi TV homepage: a 'Watch' rail where some cards show placeholder logos and a spreadsheet screenshot instead of posters" width="1280" height="530"></div>
+        <span class="compare-tag left">Before</span><span class="compare-tag right">After</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the old and new homepage">
+      </div>
+      <figcaption>Homepage, before (live site) and after (staging). Drag to compare. The old rail let posterless uploads and placeholder art sit next to real titles; the new one has a search bar up top and a curated rail. Staging uses test content, so some posters and names are blurred.</figcaption>
+    </figure>
+  </div>
+
+  <article class="case-body">
+    <div class="wrap read">
+
+      <h2>The problem</h2>
+      <p>Muvi TV had 13 paying customers, but the UI was flagged as poor. Content with no poster showed up on the homepage, there was no way to find or follow a creator, and there was no one-tap way to sign up. For a marketplace, that hurts both sides: viewers don't trust what they see, and creators can't build an audience.</p>
+
+      <h2>How I approached it</h2>
+      <div class="decision"><b>Fix what's embarrassing first (Apr 2026)</b><p>Before any redesign, I shipped a same-week filter that keeps content without a poster off the homepage. Small change, but it made the storefront look cared for straight away. The CEO's reply was "Good update!"</p></div>
+      <div class="decision"><b>Cut sign-up friction early (Aug 2026)</b><p>Google Sign-In shipped as the first revamp step, because nothing else matters if viewers drop off before they can pay.</p></div>
+      <div class="decision"><b>Make creators the unit of the product</b><p>The revamp centres on the creator: a creator page with follow and follower counts, creator search, and SEO-friendly share links so creators can bring their own audience.</p></div>
+      <div class="decision"><b>Narrow the catalogue on purpose</b><p>I kept launch scope tight: audio content is restricted on the new front end, so the first release is about getting video right.</p></div>
+
+      <figure class="shot pair">
+        <div>
+          <img src="../assets/muvi-tv/before-content.webp" alt="Old content page: a dark banner with the title, a Pay and Play button, price and access period" width="1080" height="683" loading="lazy">
+          <span class="pair-tag">Before</span>
+        </div>
+        <div>
+          <img src="../assets/muvi-tv/after-content.webp" alt="New content page: a large player, the title, the creator with a Follow button and follower count, Watch Trailer and Share buttons" width="1080" height="683" loading="lazy">
+          <span class="pair-tag">After</span>
+        </div>
+        <figcaption>Content page. The old page was a pay button and a price. The new one puts the creator next to the title, with Follow, Share and a trailer, so every title also grows the creator's audience.</figcaption>
+      </figure>
+
+      <figure class="shot">
+        <img src="../assets/muvi-tv/after-creator.webp" alt="New creator page: banner, avatar, creator name, follower and video counts, a Follow button, and a grid of the creator's content" width="1080" height="683" loading="lazy">
+        <figcaption>New creator page: one place for a creator's catalogue, with followers and a follow button.</figcaption>
+      </figure>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <img src="../assets/muvi-tv/after-search.webp" alt="Search box open with live suggestions as the user types" width="1080" height="683" loading="lazy">
+          <figcaption>Search with live suggestions in the header.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/muvi-tv/after-sign-in.webp" alt="Sign-in card with 'Sign in with Google' above the email and password fields" width="1080" height="683" loading="lazy">
+          <figcaption>Google Sign-In first, email second.</figcaption>
+        </figure>
+      </div>
+
+      <h2>A call I didn't win</h2>
+      <p>I argued for some free content on Muvi TV so creators could grow an audience before asking viewers to pay. The CEO overruled me on unit economics. I committed to it, and we landed on a 20% commission with no monthly fee for creators, which kept the barrier to joining low.</p>
+
+      <h2>Outcome so far</h2>
+      <div class="result-grid">
+        <div><b>13+</b><span>paying customers on the marketplace</span></div>
+        <div><b>Same week</b><span>from flagged UI to the homepage quality fix</span></div>
+        <div><b>Staging</b><span>creator follow, search, share links, new pages</span></div>
+      </div>
+      <div class="callout honest"><p>The revamp is on staging and not live yet. I'll add real numbers here after launch: sign-up conversion with Google Sign-In, follows per creator, and traffic from share links.</p></div>
+
+      <h2>What I'd do differently</h2>
+      <p>I'd set up event tracking for sign-ups, follows and shares before the revamp, not after. Then the launch would have a clean baseline to compare against from day one.</p>
+
+      <div class="next-case">
+        <a href="../index.html#work">← All work</a>
+        <a href="payments-leakage.html">Next: Payments partner-contract leakage →</a>
+      </div>
+    </div>
+  </article>
+</main>
+<footer><div class="wrap">© 2026 Rituparno Sen. Customer names are left out and figures are rounded where needed. "After" screenshots are from the staging site, which uses test content.</div></footer>
+<script src="../site.js"></script>
+<script>
+(function () {
+  document.querySelectorAll('[data-compare]').forEach(function (fig) {
+    var range = fig.querySelector('input[type=range]');
+    var before = fig.querySelector('.compare-before');
+    function set(v) { before.style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)'; fig.style.setProperty('--pos', v + '%'); }
+    range.addEventListener('input', function () { set(range.value); });
+    set(range.value);
+  });
+})();
+</script>
+</body>
+</html>
