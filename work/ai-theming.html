@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shipping Muvi's first production AI feature · Rituparno Sen</title>
+  <meta name="description" content="How I scoped, evaluated and launched Gemini-powered app theming at Muvi, and how it lifted lead-to-customer conversion from 5% to 7%.">
+  <meta property="og:title" content="Shipping Muvi's first production AI feature · Rituparno Sen">
+  <meta property="og:description" content="How I scoped, evaluated and launched Gemini-powered app theming at Muvi, and how it lifted lead-to-customer conversion from 5% to 7%.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f5f5b'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>R</text></svg>">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Rituparno Sen</a>
+    <ul>
+      <li><a href="../index.html#work">Work</a></li>
+      <li class="hide-sm"><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a class="cv" href="../assets/Rituparno_Sen_CV.pdf" target="_blank" rel="noopener">CV ↗</a></li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <header class="case-hero">
+    <div class="wrap">
+      <a class="back" href="../index.html#work">← All work</a>
+      <p class="eyebrow">AI PM · Muvi · 2026</p>
+      <h1>Shipping Muvi's first production AI feature: app theming from a prompt, a screenshot or a URL</h1>
+      <p class="lede">Customers told us their apps didn't look like their brand. I turned that into Muvi's first AI feature in production, and built in the guardrails that let us trust it in front of customers.</p>
+      <dl class="meta"><div><dt>Role</dt><dd>Product Manager (owner)</dd></div><div><dt>Team</dt><dd>Mobile apps, VD, design, QA</dd></div><div><dt>Model</dt><dd>Google Gemini</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+    </div>
+  </header>
+  <article class="case-body">
+    <div class="wrap read">
+
+      <h2>The problem</h2>
+      <p>Muvi customers build their streaming apps in our no-code <strong>Mobile Visual Designer</strong>. Theming was the slow part. Picking colours that matched the brand and still worked across every screen took many rounds of trial and error, and on sales demos a prospect's app looked like a generic template, not their brand.</p>
+      <p>So the job was to get a customer from "here's our brand" to a themed, on-brand app in minutes, without letting a bad generation break a live app.</p>
+
+      <h2>What I built</h2>
+      <p>The customer gives the designer one of three inputs, and Gemini returns a full theme that drops into the app's existing design system:</p>
+      <ul>
+        <li><strong>A prompt</strong>, e.g. "dark, cinematic, gold accents"</li>
+        <li><strong>A screenshot</strong> of their brand, website or an app they like</li>
+        <li><strong>A URL</strong> of their existing site</li>
+      </ul>
+      <p>The output lands as an editable draft in the designer, never straight in the live app, so the customer keeps the final say.</p>
+
+      <h2>Making it trustworthy</h2>
+      <p>Generating a theme was the easy part. I spent most of my time on what happens when the output is bad.</p>
+      <div class="decision"><b>Evals before launch</b><p>I reviewed outputs by hand against a fixed set of prompts, screenshots and URLs, checking whether each theme was usable as-is, needed tweaks, or was broken. That told us where the model was weak before customers found out.</p></div>
+      <div class="decision"><b>Validation rules</b><p>Every response is checked before it reaches the designer. Anything malformed or incomplete is rejected and never shown.</p></div>
+      <div class="decision"><b>Retry, then fall back</b><p>If a generation fails validation, the system retries. If it still fails, the customer gets a safe default theme and a clear message, never a broken screen.</p></div>
+      <div class="decision"><b>Human in the loop</b><p>The AI writes a draft and the customer publishes it. That kept the downside small while we learned how the model behaved on real brand inputs.</p></div>
+
+      <h2>Outcome</h2>
+      <div class="result-grid">
+        <div><b>5%→7%</b><span>lead-to-customer conversion after launch (+40% relative)</span></div>
+        <div><b>2</b><span>enterprise wins that followed AI demos</span></div>
+        <div><b>1st</b><span>production AI feature at Muvi</span></div>
+      </div>
+      <div class="callout honest"><p><strong>On attribution:</strong> conversion has more than one cause, so I don't claim the AI feature did all of it. What I can point to is timing: the lift came after launch, and both enterprise deals closed after prospects saw the AI theming demo.</p></div>
+      <p>The feature also opened the way for more AI work. AI palette generation followed in the same designer, and I now own the <strong>AI Template</strong> project (in progress). It turns a prompt, a screenshot or a Figma file into a custom front end on Muvi's APIs, with one codebase replacing five templates.</p>
+
+      <h2>What I'd do differently</h2>
+      <p>I'd add usage tracking from day one: how many generations get published, edited heavily or thrown away. Manual evals told us whether the output was good. Usage data would have told us whether it was <em>useful</em>, and that's the number I'd want in every AI review now.</p>
+
+      <div class="next-case">
+        <a href="../index.html#work">← All work</a>
+        <a href="visual-designer.html">Next: Fixing the no-code builder →</a>
+      </div>
+    </div>
+  </article>
+</main>
+<footer><div class="wrap">© 2026 Rituparno Sen. Customer names are left out and figures are rounded where needed.</div></footer>
+</body>
+</html>
