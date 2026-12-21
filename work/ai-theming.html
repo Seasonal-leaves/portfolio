@@ -52,7 +52,7 @@
       <p>Generating a theme was the easy part. I spent most of my time on what happens when the output is bad.</p>
       <div class="decision"><b>Evals before launch</b><p>I reviewed outputs by hand against a fixed set of prompts, screenshots and URLs, checking whether each theme was usable as-is, needed tweaks, or was broken. That told us where the model was weak before customers found out.</p></div>
       <div class="decision"><b>Validation rules</b><p>Every response is checked before it reaches the designer. Anything malformed or incomplete is rejected and never shown.</p></div>
-      <div class="decision"><b>Retry, then fall back</b><p>If a generation fails validation, the system retries. If it still fails, the customer gets a safe default theme and a clear message, never a broken screen.</p></div>
+      <div class="decision"><b>A backup model, then a safe default</b><p>If Gemini's output fails validation, the request goes to a separate fallback model. If that also fails, the customer gets a safe default theme and a clear message, never a broken screen.</p></div>
       <div class="decision"><b>Human in the loop</b><p>The AI writes a draft and the customer publishes it. That kept the downside small while we learned how the model behaved on real brand inputs.</p></div>
 
       <h2>Outcome</h2>
