@@ -8,12 +8,12 @@ I'm a product manager working on AI and platform products in B2B SaaS. At Muvi I
 
 | Case study | Area |
 |---|---|
-| [Shipping the first AI feature in Muvi's mobile app builder](https://rituparnosen.vercel.app/work/ai-theming) | AI PM: Gemini theming, evals, fallback model |
-| [Cutting support load by fixing recurring problems in the no-code builder](https://rituparnosen.vercel.app/work/visual-designer) | Platform: 30% fewer tickets, TV designer |
-| [Launching Shorts: a vertical micro-drama app, 0→1](https://rituparnosen.vercel.app/work/shorts) | 0→1 launch and monetisation |
-| [Revamping Muvi TV: a creator pay-per-view marketplace](https://rituparnosen.vercel.app/work/muvi-tv) | Marketplace revamp |
-| [Finding revenue leaking out through payments partner contracts](https://rituparnosen.vercel.app/work/payments-leakage) | Fintech: 20% of product revenue recovered |
-| [Natural-language content discovery: from competitor signal to prototype](https://rituparnosen.vercel.app/work/ai-discovery) | AI prototype |
+| [AI theming for Muvi's mobile app builder](https://rituparnosen.vercel.app/work/ai-theming) | AI PM: Gemini theming, evals, fallback model |
+| [Fewer support tickets for the Visual Designer](https://rituparnosen.vercel.app/work/visual-designer) | Platform: 30% fewer tickets, TV designer |
+| [Shorts, an app for vertical micro-dramas](https://rituparnosen.vercel.app/work/shorts) | 0→1 launch and monetisation |
+| [Rebuilding Muvi TV](https://rituparnosen.vercel.app/work/muvi-tv) | Marketplace revamp |
+| [Checking what payment partners owed us](https://rituparnosen.vercel.app/work/payments-leakage) | Fintech: 20% of product revenue recovered |
+| [A prototype for searching by mood](https://rituparnosen.vercel.app/work/ai-discovery) | AI prototype |
 
 ## Contact
 
@@ -40,6 +40,6 @@ vercel.json         Clean URLs (/work/shorts instead of /work/shorts.html)
 ### Making changes
 
 - **Small text fix:** open the file on GitHub, click the pencil icon, edit, then **Commit changes**.
-- **New case study:** copy an existing page in `work/`, edit it, and add a card for it in `index.html`.
+- **New case study:** copy an existing page in `work/`, edit it, and add an entry for it under Projects in `index.html`.
 - **Nav bar:** it's repeated on every page, so change it in `index.html` and in each file in `work/`.
 - **Rolling back:** in Vercel, open Deployments, pick a working version, and choose **Promote to Production**.
