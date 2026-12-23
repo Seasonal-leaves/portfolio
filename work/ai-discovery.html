@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Natural-language content discovery: from competitor signal to prototype · Rituparno Sen</title>
-  <meta name="description" content="How I pitched and prototyped an in-app AI agent for natural-language content discovery at Muvi, and worked through data scope, cost and pricing.">
-  <meta property="og:title" content="Natural-language content discovery: from competitor signal to prototype · Rituparno Sen">
-  <meta property="og:description" content="How I pitched and prototyped an in-app AI agent for natural-language content discovery at Muvi, and worked through data scope, cost and pricing.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f5f5b'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'>R</text></svg>">
+  <title>A prototype for searching by mood | Rituparno Sen</title>
+  <meta name="description" content="A Google AI Studio prototype that finds films from requests like &quot;mystery movies without violence&quot;.">
+  <meta property="og:title" content="A prototype for searching by mood">
+  <meta property="og:description" content="A Google AI Studio prototype that finds films from requests like &quot;mystery movies without violence&quot;.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>R</text></svg>">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -15,53 +15,39 @@
   <div class="wrap">
     <a class="brand" href="../index.html">Rituparno Sen</a>
     <ul>
-      <li><a href="../index.html#work">Work</a></li>
-      <li class="hide-sm"><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#work">Projects</a></li>
+      <li class="hide-sm"><a href="../index.html#experience">Experience</a></li>
       <li><a href="../index.html#contact">Contact</a></li>
-      <li><a class="cv-pill" href="../assets/Rituparno_Sen_CV.pdf" target="_blank" rel="noopener">Resume ↓</a></li>
+      <li><a class="resume" href="../assets/Rituparno_Sen_CV.pdf" target="_blank" rel="noopener">Resume</a></li>
     </ul>
   </div>
 </nav>
-<main>
-  <header class="case-hero">
-    <div class="wrap">
-      <a class="back" href="../index.html#work">← All work</a>
-      <p class="eyebrow">AI prototype · Muvi · 2026</p>
-      <h1>Natural-language content discovery: from a competitor signal to a working prototype</h1>
-      <p class="lede">Viewers don't search by title. They search by mood. I wanted our customers' apps to understand “mystery movies without violence”.</p>
-      <dl class="meta"><div><dt>Role</dt><dd>Product Manager</dd></div><div><dt>Tools</dt><dd>Google AI Studio</dd></div><div><dt>Timeline</dt><dd>Jul – Aug 2026</dd></div><div><dt>Status</dt><dd>Prototype</dd></div></dl>
-    </div>
-  </header>
-  <article class="case-body">
-    <div class="wrap read">
+<main class="wrap case">
+  <a class="back" href="../index.html#work">All projects</a>
+  <h1>A prototype for searching by mood</h1>
+  <p class="summary">I built a small assistant that can answer requests like "mystery movies without violence" from a streaming catalogue, and used it to pitch the idea at Muvi.</p>
+  <p class="facts">Product manager. Built in Google AI Studio, July to August 2026. Prototype only.</p>
 
-      <h2>The signal</h2>
-      <p>I noticed a major Indian streaming service had added a ChatGPT-style assistant to its app. Our customers' apps only had keyword search, so a viewer who wanted "something light to watch with my parents" had nowhere to start.</p>
+  <div class="prose">
+    <h2>Where the idea came from</h2>
+    <p>A large Indian streaming service had added a ChatGPT-style assistant to its app. Our customers' apps only had keyword search, which is no help to someone who wants "something light to watch with my parents".</p>
+    <p>I pitched it to my manager, who backed it, and then built a working version so the review could look at real answers.</p>
 
-      <h2>What I did</h2>
-      <div class="decision"><b>Pitched it with a clear user problem</b><p>I framed it around natural-language queries viewers actually type, not "add AI". My manager backed it and asked for more ideas like it.</p></div>
-      <div class="decision"><b>Built a working prototype</b><p>Instead of a slide, I built a prototype in Google AI Studio that answers natural-language queries over a content catalogue, so the review could be about real behaviour.</p></div>
-      <div class="decision"><b>Worked through the hard questions</b><p>The review raised the questions every AI feature needs answered, and I worked through each one:</p></div>
-      <ul>
-        <li><strong>Data scope:</strong> metadata only (cheap, limited) or transcripts too (richer, costlier)?</li>
-        <li><strong>Cost vs quality:</strong> which model, and what it costs per query at customer scale</li>
-        <li><strong>Pricing:</strong> which customer plans include it, and whether it's a paid add-on</li>
-        <li><strong>Visibility:</strong> where it lives in the UI so viewers find it without it getting in the way</li>
-      </ul>
+    <h2>What the review asked</h2>
+    <ul>
+      <li>Should it read only the metadata, which is cheap, or transcripts as well, which give better answers and cost more?</li>
+      <li>Which model should it use, and what does each query cost once every customer has it?</li>
+      <li>Is it part of a plan or a paid add-on?</li>
+      <li>Where does it sit in the app so that people find it and it stays out of the way?</li>
+    </ul>
+    <p>I worked through each of these for the proposal, which was approved for further exploration. It's now part of the AI roadmap I own for our mobile and TV apps.</p>
 
-      <h2>Where it went</h2>
-      <p>It fed into the AI roadmap for mobile and TV apps, which I now own as spec owner, alongside AI theming and the AI Template work.</p>
+    <h2>The weak spot</h2>
+    <p>I wrote the test queries myself. Pulling a handful from customers' search logs would have been a fairer test, and more convincing in the room.</p>
 
-      <h2>What I'd do differently</h2>
-      <p>I'd test it with a handful of real viewer queries from customer search logs early on. A prototype is most convincing when it works on what real users type, not on what the PM types.</p>
-
-      <div class="next-case">
-        <a href="../index.html#work">← All work</a>
-        <a href="ai-theming.html">Next: AI app theming with Gemini →</a>
-      </div>
-    </div>
-  </article>
+    <p class="next">Back to the first project: <a href="ai-theming.html">AI theming for the mobile app builder</a></p>
+  </div>
 </main>
-<footer><div class="wrap">© 2026 Rituparno Sen. Customer names are left out and figures are rounded where needed.</div></footer>
+<footer><div class="wrap">© 2026 Rituparno Sen. Customer names are left out and some figures are rounded.</div></footer>
 </body>
 </html>
