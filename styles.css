@@ -115,6 +115,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .row p { max-width: 680px; }
 @media (max-width: 800px) { .row { grid-template-columns: 1fr; gap: 6px; } }
 
+.row.skill + .row.skill { margin-top: 14px; }
+
 /* Home: contact */
 .contact { display: flex; gap: 36px; align-items: center; }
 .contact img { width: 170px; border-radius: 4px; }
